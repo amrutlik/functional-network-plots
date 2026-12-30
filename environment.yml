@@ -1,0 +1,7 @@
+name: netplot
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - networkx
+  - graphviz
